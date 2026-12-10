@@ -301,6 +301,12 @@ Popular colour themes, dark and light versions of palettes you may know from oth
   <img alt="A Python file shown in four themes, two dark and two light, chosen with load-theme, then switched between a light and a dark theme." src="https://raw.githubusercontent.com/Tuatara-Editor/tuatara-themes/main/media/themes.gif">
 </picture>
 
+### rowpaint
+
+The lines of any file painted in colours of your own, a text colour and a ground as `#RRGGBB`, as a reader marks a page. The colours are kept for you alone, by the file's SHA-256 sum, and painting writes nothing beside the file; numbered pairs paint a line with one key.
+
+[Repository](https://github.com/Tuatara-Editor/tuatara-rowpaint) · [Manual](https://tuatara-editor.github.io/tuatara-rowpaint/)
+
 ### Loading a package
 
 A package is loaded by a line in Tuatara's init file (`~/.config/tuatara/init.lisp`), its settings after `:config`, as its README shows:
