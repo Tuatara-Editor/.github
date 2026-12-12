@@ -41,7 +41,7 @@ jobs:
             if grep -q 'HTTP 404' "$RUNNER_TEMP/gh-error"; then
               role=none
             else
-              echo "::error::GitHub could not say what $AUTHOR may do in $REPOSITORY: $(cat "$RUNNER_TEMP/gh-error")"
+              echo "::error::GitHub could not say what $AUTHOR may do in $REPOSITORY: $(tr '\n' ' ' < "$RUNNER_TEMP/gh-error")"
               exit 1
             fi
           fi
