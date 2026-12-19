@@ -281,7 +281,7 @@ Your agenda shared with GNOME Calendar, Thunderbird and phones through a CalDAV 
 
 ### csvdt
 
-[csvdt](https://github.com/YardQuit/csvdt), which converts the timestamps and durations of CSV records, run over a buffer, a selection or banked lines. Its output comes in a buffer of its own. The timeline in the film is made up.
+[csvdt](https://github.com/Tuatara-Editor/tuatara-csvdt), which converts the timestamps and durations of CSV records, run over a buffer, a selection or banked lines. Its output comes in a buffer of its own. The timeline in the film is made up.
 
 [Repository](https://github.com/Tuatara-Editor/tuatara-csvdt) · [Manual](https://tuatara-editor.github.io/tuatara-csvdt/)
 
