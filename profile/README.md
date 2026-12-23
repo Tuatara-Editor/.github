@@ -39,7 +39,7 @@ walks through it step by step.
 It works on any file system, and best on one that shares blocks between
 files (btrfs, XFS, bcachefs, ZFS): there a copy of a large file takes no time
 and no space, and a save shares the blocks of what did not change wherever it
-can. `M-x check-health` says which of the programs Tuatara can use are
+can. `M-x self-check` says which of the programs Tuatara can use are
 installed; the [tuatara README](https://github.com/Tuatara-Editor/tuatara#readme)
 says what to install beside it.
 
@@ -318,7 +318,7 @@ A package is loaded by a line in Tuatara's init file (`~/.config/tuatara/init.li
   (setf *outlook-include-deleted* nil))
 ```
 
-At the next start Tuatara asks once whether to compile and load it (`v` shows its source first); `M-x check-health` then says whether the programs it uses are found. Each package's README says what it needs beside Tuatara and how to install it, also on a machine without internet.
+At the next start Tuatara asks once whether to compile and load it (`v` shows its source first); `M-x self-check` then says whether the programs it uses are found. Each package's README says what it needs beside Tuatara and how to install it, also on a machine without internet.
 
 Contributions to the editor come through pull requests from approved
 contributors; see its `CONTRIBUTING.md`. The packages are written and kept by
