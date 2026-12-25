@@ -307,6 +307,12 @@ The lines of any file painted in colours of your own, a text colour and a ground
 
 [Repository](https://github.com/Tuatara-Editor/tuatara-rowpaint) · [Manual](https://tuatara-editor.github.io/tuatara-rowpaint/)
 
+### html-view
+
+An HTML file shown as it looks, drawn by the Firefox, Chromium or WeasyPrint on your computer. The program is shut in a sandbox with no network and no scripts, so nobody learns that you opened the file. Pictures and styles beside the page are left out until you ask for them, and a line over the pages says what was left out.
+
+[Repository](https://github.com/Tuatara-Editor/tuatara-html-view) · [Manual](https://tuatara-editor.github.io/tuatara-html-view/)
+
 ### Loading a package
 
 A package is loaded by a line in Tuatara's init file (`~/.config/tuatara/init.lisp`), its settings after `:config`, as its README shows:
