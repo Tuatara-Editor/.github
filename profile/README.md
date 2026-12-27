@@ -307,6 +307,12 @@ The lines of any file painted in colours of your own, a text colour and a ground
 
 [Repository](https://github.com/Tuatara-Editor/tuatara-rowpaint) · [Manual](https://tuatara-editor.github.io/tuatara-rowpaint/)
 
+### evidence
+
+For examining files that must stay untouched. Tuatara by itself writes nothing in the directories you name as evidence; this package says `Evidence` in the mode line, tells which setting marks a file, and copies files out with their SHA-256 sums checked and a log beside the copies.
+
+[Repository](https://github.com/Tuatara-Editor/tuatara-evidence) · [Manual](https://tuatara-editor.github.io/tuatara-evidence/)
+
 ### html-view
 
 An HTML file shown as it looks, drawn by the Firefox, Chromium or WeasyPrint on your computer. The program is shut in a sandbox with no network and no scripts, so nobody learns that you opened the file. Pictures and styles beside the page are left out until you ask for them, and a line over the pages says what was left out.
