@@ -13,7 +13,12 @@ the ideas of Emacs, made to open files from anywhere safely.
 
 ### Try it: pre-release testers welcome
 
-From the newest [release](https://github.com/Tuatara-Editor/tuatara/releases),
+On Fedora 44, Ubuntu 26.04 and newer, and on Arch and Omarchy, `dnf`, `apt` or
+`pacman` can install Tuatara and update it with the rest of your system:
+[Getting started](https://tuatara-editor.github.io/tuatara/01-getting-started.html)
+in the manual has the lines that add its package repository.
+
+Or, from the newest [release](https://github.com/Tuatara-Editor/tuatara/releases),
 download the file for your system and `SHA256SUMS` into `~/Downloads`, then:
 
 ```sh
@@ -309,7 +314,7 @@ The lines of any file painted in colours of your own, a text colour and a ground
 
 ### evidence
 
-For examining files that must stay untouched. Tuatara by itself writes nothing in the directories you name as evidence; this package says `Evidence` in the mode line, tells which setting marks a file, and copies files out with their SHA-256 sums checked and a log beside the copies.
+For examining files that must stay untouched. Tuatara by itself writes nothing in the directories you name as evidence; this package says `Evidence` in the mode line, tells which setting marks a file, and copies files out with their SHA-256 sums checked and a log beside the copies. It also keeps the SHA-256 of each file in a hash file of its own, in a directory beside the evidence, and says later which files are the same, changed or missing.
 
 [Repository](https://github.com/Tuatara-Editor/tuatara-evidence) · [Manual](https://tuatara-editor.github.io/tuatara-evidence/)
 
