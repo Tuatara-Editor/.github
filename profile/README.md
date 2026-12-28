@@ -24,8 +24,8 @@ download the file for your system and `SHA256SUMS` into `~/Downloads`, then:
 ```sh
 cd ~/Downloads
 sha256sum -c --ignore-missing SHA256SUMS                # says OK for your file
-sudo dnf install ./tuatara-*.x86_64.rpm                 # Fedora 40 and newer
-sudo apt install ./tuatara_*_amd64.deb                  # Ubuntu 24.04 and newer, Debian 13
+sudo dnf install ./tuatara-*.x86_64.rpm                 # Fedora 44 and newer
+sudo apt install ./tuatara_*_amd64.deb                  # Ubuntu 26.04 and newer
 sudo pacman -U tuatara-*-x86_64.pkg.tar.zst             # Arch and Omarchy
 ```
 
