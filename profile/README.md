@@ -13,8 +13,9 @@ the ideas of Emacs, made to open files from anywhere safely.
 
 ### Try it: pre-release testers welcome
 
-On Fedora 44, Ubuntu 26.04 and newer, and on Arch and Omarchy, `dnf`, `apt` or
-`pacman` can install Tuatara and update it with the rest of your system:
+On Fedora 44, Ubuntu 26.04 and newer, on openSUSE Tumbleweed and Leap 16.1, and
+on Arch and Omarchy, `dnf`, `apt`, `zypper` or `pacman` can install Tuatara and
+update it with the rest of your system:
 [Getting started](https://tuatara-editor.github.io/tuatara/01-getting-started.html)
 in the manual has the lines that add its package repository.
 
@@ -25,6 +26,7 @@ download the file for your system and `SHA256SUMS` into `~/Downloads`, then:
 cd ~/Downloads
 sha256sum -c --ignore-missing SHA256SUMS                # says OK for your file
 sudo dnf install ./tuatara-*.x86_64.rpm                 # Fedora 44 and newer
+sudo zypper install --allow-unsigned-rpm ./tuatara-*.x86_64.rpm   # openSUSE
 sudo apt install ./tuatara_*_amd64.deb                  # Ubuntu 26.04 and newer
 sudo pacman -U tuatara-*-x86_64.pkg.tar.zst             # Arch and Omarchy
 ```
